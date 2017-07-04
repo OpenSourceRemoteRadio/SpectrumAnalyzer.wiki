@@ -84,22 +84,22 @@ Programming sequence for Goertzel module is specified below. Please note that th
 
 The resource usage for the various DSPBA design blocks targeted to Arria 10, 10AS066N2F40I1SGES is
 
-|-----------------------------------------------------------------|
+
 | Resource | Resource usage |
-|-----------------------------------------------------------------|
+| --------------------- | --------------------- |
 | Logic Utilization (In ALMs) | 673 |
 | Registers - Total | 972 |
 | Total DSP blocks | 4 |
 | M20K blocks | 0 |
 | Block memory bits | 0 |
-|-----------------------------------------------------------------|
+
 
 ## FMAX
-|--------------------------|--------------------|-------------------|
+
 | Clock domains | Fmax(MHz) | Target frequency |
-|--------------------------|--------------------|-------------------|
+| ------------------ | ------------------ | ------------------ |
 | DSP clock | 278.86MHz | 245.76 MHz |
-|--------------------------|--------------------|-------------------|
+
 
 ## System Integration
 
